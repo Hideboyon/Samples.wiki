@@ -8,6 +8,8 @@ Office 365(O365)を会社のメールで使っていたので、特定のメー�
 
 ## 参考にしたページのリンク集
 シンプルな説明で一番わかりやすかった 
+
 ↓ 
-Python で Office 365 からメールを送信する
+
+Python で Office 365 からメールを送信する 
 http://honeotech.hatenablog.com/entry/2018/01/03/023911
