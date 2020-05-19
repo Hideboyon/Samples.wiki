@@ -6,9 +6,7 @@ These sample codes were created by checking various things at that time.
 
 I'm making it so I can play a role in someone else's life
 
-# 日本語
-
-このページについて
+# このページについて
 
 個人レベルだけど、普段のお仕事とかで自動化できるパートは全部 python さんにお願いしようかと
 もくろんでおり、その時にいろいろ調べたりして出来上がったサンプルコードが
