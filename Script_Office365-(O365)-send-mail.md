@@ -1,5 +1,5 @@
-# Check point
-## module
+# Check point of this script
+## Module
 **smtplib**  
 It is how to use smtplib, but basically it is just to create and send MIME, but it will add processing such as login if necessary by setting the SMTP server side.
 
@@ -7,7 +7,6 @@ It is how to use smtplib, but basically it is just to create and send MIME, but 
 
 
 ## Reference link
-
 How to set up a multifunction device or application to send email using Office 365 and Microsoft 365  
 https://docs.microsoft.com/ja-jp/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-office-3
 
@@ -18,7 +17,7 @@ https://docs.microsoft.com/ja-jp/exchange/mail-flow-best-practices/how-to-set-up
   
 I am using office365(O365)for my company's email. I used to do the daily manual work extracting attachments from a particular email, but it was a lot of work, so I decided to automate it by Python.
 
-
+# このスクリプトのポイント
 
 ## 参考リンク
 
@@ -31,7 +30,7 @@ https://www.python.ambitious-engineer.com/archives/2034
 Python で Office 365 からメールを送信する 
 http://honeotech.hatenablog.com/entry/2018/01/03/023911
 
-# 作ろうと思ったモチベーションとか
+## 作ろうと思ったモチベーションとか
 
 > ※2020/5/20更新
 > Office365 が2段階認証（SMSによる認証）になったため、下記スクリプトで認証エラーが出るようになった。。。
