@@ -11,7 +11,7 @@ It is how to use smtplib, but basically it is just to create and send MIME, but 
 How to set up a multifunction device or application to send email using Office 365 and Microsoft 365  
 https://docs.microsoft.com/ja-jp/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-office-3
 
-# Motivation
+## Motivation
   
 > ※2020/5/20 update
 > Due to the change of our office policy, Office 365 to 2-step authentication(SMS authentication),the following script now > generates an authentication error.
