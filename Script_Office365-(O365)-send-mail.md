@@ -1,7 +1,9 @@
 # Check point of this script
 ## Module
 **smtplib**  
-It is how to use smtplib, but basically it is just to create and send MIME, but it will add processing such as login if necessary by setting the SMTP server side.
+It is how to use smtplib, but basically it is just to create and send MIME, but it will add processing such as login if necessary by setting the SMTP server side.  
+  
+**Emailmessage**
 
 ## Part of script
 
