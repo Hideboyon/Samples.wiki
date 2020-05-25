@@ -30,6 +30,9 @@ https://www.python.ambitious-engineer.com/archives/2034
 Python で Office 365 からメールを送信する 
 http://honeotech.hatenablog.com/entry/2018/01/03/023911
 
+email --- 電子メールと MIME 処理のためのパッケージ  
+https://docs.python.org/ja/3/library/email.html  
+
 ## 作ろうと思ったモチベーションとか
 
 > ※2020/5/20更新
