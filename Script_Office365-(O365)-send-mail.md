@@ -8,7 +8,10 @@ It is how to use smtplib, but basically it is just to create and send MIME, but 
 
 ## Reference link
 How to set up a multifunction device or application to send email using Office 365 and Microsoft 365  
-https://docs.microsoft.com/ja-jp/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-office-3
+https://docs.microsoft.com/ja-jp/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-office-3  
+  
+email — An email and MIME handling package
+https://docs.python.org/3/library/email.html
 
 ## Motivation
   
