@@ -1,9 +1,34 @@
+# Check point
+## module
+smtplib  
+
+## Part of script
+
+
+# Reference link
+
+How to set up a multifunction device or application to send email using Office 365 and Microsoft 365  
+https://docs.microsoft.com/ja-jp/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-office-3
+
 # Motivation
   
 > ※2020/5/20 update
 > Due to the change of our office policy, Office 365 to 2-step authentication(SMS authentication),the following script now > generates an authentication error.
   
 I am using office365(O365)for my company's email. I used to do the daily manual work extracting attachments from a particular email, but it was a lot of work, so I decided to automate it by Python.
+
+
+
+## 参考リンク
+
+Office 365 および Microsoft 365 を使用してメールを送信するように多機能デバイスまたはアプリケーションをセットアップする方法
+https://docs.microsoft.com/ja-jp/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-office-3  
+  
+Pythonでメール送信  
+https://www.python.ambitious-engineer.com/archives/2034
+
+Python で Office 365 からメールを送信する 
+http://honeotech.hatenablog.com/entry/2018/01/03/023911
 
 # 作ろうと思ったモチベーションとか
 
@@ -14,12 +39,3 @@ Office 365(O365)を会社のメールで使っていたので、特定のメー�
 
 ※このスクリプトはO365の自分のメールアカウントを使って、メールを送信するだけのもの。
 
-# 注意したところ
-
-# スクリプト概要
-
-## 参考にしたページのリンク集
-シンプルな説明で一番わかりやすかった  
-↓  
-Python で Office 365 からメールを送信する 
-http://honeotech.hatenablog.com/entry/2018/01/03/023911
