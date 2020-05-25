@@ -26,7 +26,7 @@ I am using office365(O365)for my company's email. I used to do the daily manual 
 
 ## 参考リンク
 
-Office 365 および Microsoft 365 を使用してメールを送信するように多機能デバイスまたはアプリケーションをセットアップする方法
+Office 365 および Microsoft 365 を使用してメールを送信するように多機能デバイスまたはアプリケーションをセットアップする方法  
 https://docs.microsoft.com/ja-jp/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-office-3  
   
 Pythonでメール送信  
