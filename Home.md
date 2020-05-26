@@ -4,7 +4,7 @@ It's a personal level, but I thought I'd ask python to do all the parts that I c
 These sample codes were created by checking various things at that time.
 I'm making it so I can play a role in someone else's life  
 
-Special thanks and respect for **Gunma17**
+Special thanks and respect for "**Gunma17**".
   
   
   
