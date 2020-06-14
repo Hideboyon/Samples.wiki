@@ -10,3 +10,7 @@ https://dekiru.net/article/12601/
   	
 Windows 10 仮想デスクトップを便利にカスタマイズできるアプリ「SylphyHorn」  
 http://tanweb.net/2019/11/02/29156/  
+
+論理的思考の放棄  
+（天才プログラマーさんの話）  
+https://softether.hatenadiary.org/entry/20070324/p1
