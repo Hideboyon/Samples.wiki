@@ -11,8 +11,6 @@ Edit contents of email.
 ↓  
 Sending Email processing.  
 
-
 # Motivation
 
-# About script flow
 
