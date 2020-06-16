@@ -26,7 +26,7 @@ I'll leave it here as a reminder to myself.
 My father showed off his knowledge of the books he read.  
 He was a bit of as an example of how not to behave, but now I'm grateful to my father for making me realize that.  
   
-**Sapiens: A Brief History of Humankind (English Edition) Kindle**  
+***Sapiens: A Brief History of Humankind (English Edition) Kindle*** 
 It is a story about the human organism from a super bird's eye view. The interesting thing is that it is similar to the blog "Abandonment of Logical Thinking" by the genius programmer I mentioned above. The part where the individual was. Humans are not made to think logically in the first place...part of it.   
 https://amzn.to/3hvqZAl
   
