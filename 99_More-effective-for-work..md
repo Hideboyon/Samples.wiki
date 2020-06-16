@@ -26,7 +26,7 @@ I'll leave it here as a reminder to myself.
 My father showed off his knowledge of the books he read.  
 He was a bit of as an example of how not to behave, but now I'm grateful to my father for making me realize that.  
   
-▼Sapiens: A Brief History of Humankind (English Edition) Kindle版
+**Sapiens: A Brief History of Humankind (English Edition) Kindle**  
 It is a story about the human organism from a super bird's eye view. The interesting thing is that it is similar to the blog "Abandonment of Logical Thinking" by the genius programmer I mentioned above. The part where the individual was. Humans are not made to think logically in the first place...part of it.   
 https://amzn.to/3hvqZAl
   
@@ -40,15 +40,15 @@ https://amzn.to/3hvqZAl
 故父は、読んだ本の知識をひけらかすだけで終わってしまった。  
 反面教師なところがあったけど、今ではそれに気づかせてくれた父に感謝。
 
-▼サピエンス　上下  
+**サピエンス　上下**  
 人間という生物を超俯瞰視点でみてみたって話。面白かったのは、先にあげた天才プログラマさんのブログ”論理的思考の放棄"にある種通じる個所があったところ。人間はそもそも論理的に考えるようにできていない・・・という部分。   
 https://amzn.to/3ftskWy  
 
-▼ホモ・デウス　上下  
+**ホモ・デウス　上下**    
 次世代人間という種について  
 https://amzn.to/2AuTspC  
 
-▼Make Time: How to Focus on What Matters Every Day (English Edition) Kindle版  
+**「時間術大全――人生が本当に変わる「８７の時間ワザ」**  
 日本語版タイトルは「時間術大全――人生が本当に変わる「８７の時間ワザ」 Kindle版」と大げさだけど、内容はとってもシンプルで今すぐ使える、やってみようと思える Tips が大量にある。実際にこれのおかげで、Twitter / Youtube などで時間を浪費することが減った。  
 https://amzn.to/2N0mOi3  
 
