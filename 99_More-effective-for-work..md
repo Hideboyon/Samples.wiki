@@ -30,7 +30,7 @@ He was a bit of as an example of how not to behave, but now I'm grateful to my f
 It is a story about the human organism from a super bird's eye view. The interesting thing is that it is similar to the blog "Abandonment of Logical Thinking" by the genius programmer I mentioned above. The part where the individual was. Humans are not made to think logically in the first place...part of it.   
 https://amzn.to/3hvqZAl
   
-***Homo Deus: A Brief History of Tomorrow (English Edition) Kindle***
+***Homo Deus: A Brief History of Tomorrow (English Edition) Kindle***  
 On the nexe generation of the human.  
 https://amzn.to/3e95iUP  
 
