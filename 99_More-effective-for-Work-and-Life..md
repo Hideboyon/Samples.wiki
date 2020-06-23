@@ -33,7 +33,11 @@ https://amzn.to/3hvqZAl
 ***Homo Deus: A Brief History of Tomorrow (English Edition) Kindle***  
 On the nexe generation of the human.  
 https://amzn.to/3e95iUP  
-
+  
+***Make Time: How to Focus on What Matters Every Day (English Edition) Kindle***
+The content is very simple.There plenty of tips that I can do ritght away and try. "You don't have to do them all, just find the ones that suit you", so you can easily put them into practice. Thanks to this book, I'm not spending my evenings on youtube or twitter, but more importantly on I am now able to spned my time on.  
+https://amzn.to/2ZeKa9B
+  
 # おすすめの本とか
 
 読んだ本をどうやって普段の仕事・生活で活かしていくかが大事。   
