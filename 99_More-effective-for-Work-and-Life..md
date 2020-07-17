@@ -30,12 +30,16 @@ It is a story about the human organism from a super bird's eye view. The interes
 https://amzn.to/3hvqZAl
   
 ***Homo Deus: A Brief History of Tomorrow (English Edition) Kindle***  
-On the nexe generation of the human.  
+On the nexe generation of the human. I was reading about how I only saw things from a human perespectice,and that there is such a thing as the self.Its'a little scary to hting that may be it's just an illusion,and so on and so forth,but it's aslo a little scary to think that the human species it's a reat nurient for the brain to help myself think about where i'm going and what i want to be. Good book!
 https://amzn.to/3e95iUP  
   
 ***Make Time: How to Focus on What Matters Every Day (English Edition) Kindle***  
 The content is very simple.There plenty of tips that I can do ritght away and try. "You don't have to do them all, just find the ones that suit you", so you can easily put them into practice. Thanks to this book, I'm not spending my evenings on youtube or twitter, but more importantly on I am now able to spned my time on.  
-https://amzn.to/2ZeKa9B
+https://amzn.to/2ZeKa9B  
+
+***The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change***  
+I'd get into self-help books and get bored after tow or three days, and then I'd read them and they all said the same thing.I was tired of being there, I finally came to this book that foucused on making it a habit.I can't do everything in here, not everything, but I have to do it to imprint it on my unconscious mind.I writhe the most important lines from this book in my diary almost every day for.Honestly,this one self-book is enough for me.  
+https://amzn.to/3fF7HHI
   
 # おすすめの本とか
 
@@ -51,10 +55,13 @@ https://amzn.to/2ZeKa9B
 https://amzn.to/3ftskWy  
 
 **ホモ・デウス　上下**    
-次世代人間という種について  
+次世代人間という種について。読んでいていかに自分が人間の目線でしか物事をみていなかったか、自己というものがあると思っていたけどそれは幻想かもしれない、などなど少し怖くなってくるけど、人間という種がこれから何処へ行くのか、自分はどうありたいのかを考えるうえで、脳への栄養素としてとても良い本。  
 https://amzn.to/2AuTspC  
 
 **「時間術大全――人生が本当に変わる「８７の時間ワザ」**  
 日本語版タイトルは「時間術大全――人生が本当に変わる「８７の時間ワザ」 Kindle版」と大げさだけど、内容はとってもシンプルで今すぐ使える、やってみようと思える Tips が大量にある。実際にこれのおかげで、Twitter / Youtube などで時間を浪費することが減った。  
 https://amzn.to/2N0mOi3  
 
+**7つの習慣　人格主義の回復**　　
+自己啓発とかハマっては2日～3日で飽きてしまい、読んではどれもこれも同じことが書いてあって疲弊してしまっていた。最終的に [習慣化] することにフォーカスしたこの本に辿りついた。ここに書いてあること、すべて実行できるわけじゃないけど、無意識に刷り込むために、自分にとって一番大切なセリフはほぼ毎日、日記に書いている。正直、自己啓発本はこれ一冊、これ一冊だけに集中すればいい。     
+https://amzn.to/2OziPde  
