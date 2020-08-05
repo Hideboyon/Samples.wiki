@@ -19,12 +19,13 @@ https://softether.hatenadiary.org/entry/20070324/p1
 https://softether.hatenadiary.org/entry/20070326/p2
 
 # Recommended Books.
-It's important to know how to apply the books I read to ymy everyday work and life.   
-I'll leave it here as a reminder to myself.  
+It's important to know how to apply the books I read to my everyday work and life.   
   
-My father showed off his knowledge of the books he read.  
-He was a bit of as an example of how not to behave, but now I'm grateful to my father for making me realize that.  
+I'll leave it here as a reminder to myself.    
   
+My father, who is now deceased, ended up just revealing his knowledge of the books he read.He was a bit of as an antagonist, but now he's turned out that knowledge into wisdom.Thanks to my fother for maiking me awaer of this,and makingme actually use it.  
+
+
 ***Sapiens: A Brief History of Humankind (English Edition) Kindle***  
 It is a story about the human organism from a super bird's eye view. The interesting thing is that it is similar to the blog "Abandonment of Logical Thinking" by the genius programmer I mentioned above. The part where the individual was. Humans are not made to think logically in the first place...part of it.   
 https://amzn.to/3hvqZAl
